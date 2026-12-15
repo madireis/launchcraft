@@ -166,7 +166,7 @@ LaunchCraft ships a **zero-dependency stdio JSON-RPC 2.0 MCP server** (`src/mcp.
   "mcpServers": {
     "launchcraft": {
       "command": "npx",
-      "args": ["-y", "launchcraft", "mcp"]
+      "args": ["-y", "github:madireis/launchcraft", "mcp"]
     }
   }
 }
