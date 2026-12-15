@@ -30,10 +30,10 @@
 ## ã‚¯ã‚¤ãƒƒã‚¯ã‚¹ã‚¿ãƒ¼ãƒˆ
 
 ```bash
-npx launchcraft doctor
-npx launchcraft audit .
-npx launchcraft kpi-hero examples/kpi-hero.json --out assets/
-npx launchcraft scaffold-manifests . --name my-repo
+npx github:madireis/launchcraft doctor
+npx github:madireis/launchcraft audit .
+npx github:madireis/launchcraft kpi-hero examples/kpi-hero.json --out assets/
+npx github:madireis/launchcraft scaffold-manifests . --name my-repo
 ```
 
 è©³ç´°ã¯è‹±èªžç‰ˆ [README.md](../../README.md) ã‚’ã”è¦§ãã ã•ã„ã€‚

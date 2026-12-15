@@ -33,7 +33,7 @@
   <a href="#25-point-viral-audit"><strong>25-Point Audit</strong></a> ·
   <a href="#mcp-server--agent-skills"><strong>MCP &amp; Agent Skills</strong></a> ·
   <a href="#benchmarks"><strong>Benchmarks</strong></a> ·
-  <a href="site/index.html"><strong>Website</strong></a>
+  <a href="https://madireis.github.io/launchcraft/"><strong>Website</strong></a>
 </p>
 
 <picture>
@@ -64,16 +64,16 @@ Building those launch assets manually takes 4+ hours across Figma, OBS, and imag
 
 ```bash
 # Check local Chrome/Edge/Brave environment
-npx launchcraft doctor
+npx github:madireis/launchcraft doctor
 
 # Audit your repository against all 25 viral readiness checks
-npx launchcraft audit .
+npx github:madireis/launchcraft audit .
 
 # Generate paired 2x Retina dark + light KPI hero banners + <picture> snippet
-npx launchcraft kpi-hero examples/kpi-hero.json --out assets/
+npx github:madireis/launchcraft kpi-hero examples/kpi-hero.json --out assets/
 
 # Scaffold universal manifests (.claude-plugin, .codex-plugin, .agents, .cursor, SKILL.md, .gitattributes)
-npx launchcraft scaffold-manifests . --name my-repo --owner my-handle
+npx github:madireis/launchcraft scaffold-manifests . --name my-repo --owner my-handle
 ```
 
 ### 2. Install as an Agent Skill / Plugin (Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Antigravity)
@@ -91,8 +91,8 @@ codex plugin marketplace add madireis/launchcraft
 codex plugin add launchcraft@launchcraft
 
 # Direct MCP registration (Claude Code / Codex / Cursor / OpenCode)
-claude mcp add launchcraft -- npx -y launchcraft mcp
-codex mcp add launchcraft -- npx -y launchcraft mcp
+claude mcp add launchcraft -- npx -y github:madireis/launchcraft mcp
+codex mcp add launchcraft -- npx -y github:madireis/launchcraft mcp
 ```
 
 <p align="center">
