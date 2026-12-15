@@ -1,0 +1,26 @@
+{
+  "name": "LaunchCraft",
+  "repo": "madireis/launchcraft",
+  "headlinePrimary": "Series-A GitHub launch visuals.",
+  "headlineSecondary": "One local command. Zero Figma.",
+  "subtitle": "Free and local. Zero runtime dependencies. Zero telemetry. Uses your existing Chrome or Edge.",
+  "compatibility": "Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Antigravity & any MCP client",
+  "accent": "#10b981",
+  "metrics": [
+    {
+      "label": "Runtime npm deps",
+      "value": "0 deps",
+      "note": "80.9 KB source. No 300 MB Playwright download. Uses local Chrome/Edge."
+    },
+    {
+      "label": "Dual 2x KPI hero",
+      "value": "4 hrs -> 2.4 s",
+      "note": "2560x1280 dark + light PNGs measured on win32/x64 (benchmarks/results.json)."
+    },
+    {
+      "label": "25-point viral audit",
+      "value": "2.5 ms",
+      "note": "Median of 10 runs. Emits deterministic JSON fixes for coding agents."
+    }
+  ]
+}

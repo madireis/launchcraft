@@ -1,0 +1,8 @@
+{
+  "name": "LaunchCraft",
+  "repo": "madireis/launchcraft",
+  "tagline": "Local GitHub Launch Studio & MCP Server for Coding Agents",
+  "install": "npx launchcraft audit .",
+  "accent": "#34d399",
+  "stats": ["0 Runtime Deps", "2x Retina Dark+Light", "25-Point Viral Audit", "9 MCP Tools"]
+}

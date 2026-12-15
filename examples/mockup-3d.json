@@ -1,0 +1,11 @@
+{
+  "name": "LaunchCraft",
+  "headline": "From plain repo to",
+  "headlineAccent": "trending launch kit.",
+  "description": "Generate dual dark/light 2x Retina hero graphics, KPI cards, animated SVG demos, and 25-point viral audits completely locally.",
+  "urlBar": "launchcraft.dev",
+  "accent": "#38bdf8",
+  "pills": ["0 Runtime Deps", "2x Retina PNG", "Dark + Light", "Native MCP"],
+  "canvasTitle": "LaunchCraft Studio · Local Renderer",
+  "commandHint": "npx launchcraft audit . --json"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Shipping an Open-Source Repo: Manual vs. LaunchCraft",
+  "subtitle": "Same codebase. Same afternoon. Measurably sharper first-impression clarity.",
+  "before": {
+    "badge": "MANUAL LAUNCH",
+    "headline": "Text wall & broken dark mode",
+    "metric": "4+ hours",
+    "points": [
+      "Hours wrestling with Figma frames, OBS cropping, and 9 MB blurry GIFs",
+      "Single light screenshot clashes harshly on GitHub dark mode",
+      "Easy to miss .gitattributes Linguist hygiene or multi-agent manifests",
+      "300 MB Playwright/Puppeteer install required for headless screenshots"
+    ]
+  },
+  "after": {
+    "badge": "WITH LAUNCHCRAFT",
+    "headline": "Automated local studio",
+    "metric": "2.4 sec",
+    "points": [
+      "0 npm runtime dependencies — uses your existing Chrome, Edge, or Brave",
+      "Paired 2x Retina dark + light PNGs with ready-to-paste <picture> HTML",
+      "2.5 ms deterministic 25-point viral audit + 1-command agent scaffolding",
+      "Crisp 4.3 KB looping animated vector SVG terminal demos"
+    ]
+  }
+}

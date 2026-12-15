@@ -1,0 +1,15 @@
+{
+  "name": "launchcraft",
+  "owner": {
+    "name": "madireis",
+    "url": "https://github.com/madireis"
+  },
+  "plugins": [
+    {
+      "name": "launchcraft",
+      "description": "Zero-dependency local GitHub launch studio & MCP server for coding agents.",
+      "source": "./",
+      "skills": ["./skills/launchcraft"]
+    }
+  ]
+}

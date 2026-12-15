@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "launchcraft",
+  "version": "1.0.0",
+  "description": "Zero-dependency local GitHub launch studio & MCP server: dark/light KPI heroes, 3D mockups, animated SVG terminal demos, and 25-point viral readiness audits.",
+  "author": {
+    "name": "madireis",
+    "url": "https://github.com/madireis"
+  },
+  "homepage": "https://madireis.github.io/launchcraft/",
+  "repository": "https://github.com/madireis/launchcraft",
+  "license": "MIT",
+  "keywords": [
+    "github",
+    "readme",
+    "agent-skills",
+    "mcp",
+    "claude-code",
+    "codex",
+    "cursor",
+    "developer-tools"
+  ]
+}

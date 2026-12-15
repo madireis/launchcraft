@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LaunchCraft — Local GitHub Launch Studio for Coding Agents</title>
+  <meta name="description" content="Zero-dependency local GitHub launch studio & MCP server: generate 2x Retina dark/light KPI hero banners, 3D mockups, animated SVG terminal demos, and 25-point viral readiness audits." />
+  <style>
+    :root {
+      --bg: #090d16;
+      --surface: #111827;
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #34d399;
+      --accent2: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background-image:
+        radial-gradient(circle at 80% 0%, rgba(52, 211, 153, 0.14), transparent 40%),
+        radial-gradient(circle at 15% 25%, rgba(56, 189, 248, 0.10), transparent 36%);
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 0; border-bottom: 1px solid var(--border);
+    }
+    .logo img { height: 42px; display: block; }
+    nav { display: flex; gap: 22px; align-items: center; font-size: 14px; }
+    nav a { color: var(--muted); text-decoration: none; font-weight: 500; }
+    nav a:hover { color: var(--text); }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--accent); color: #052e16; font-weight: 700; font-size: 14px;
+      padding: 10px 18px; border-radius: 10px; text-decoration: none;
+    }
+    .hero { text-align: center; padding: 60px 0 36px; }
+    .eyebrow {
+      display: inline-block; font-family: monospace; font-size: 12.5px;
+      color: var(--accent); background: rgba(52,211,153,0.12);
+      border: 1px solid rgba(52,211,153,0.28); padding: 5px 14px; border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    h1 { font-size: clamp(36px, 5.6vw, 60px); font-weight: 800; letter-spacing: -0.04em; line-height: 1.08; }
+    .hero p { max-width: 680px; margin: 18px auto 0; color: var(--muted); font-size: 18.5px; }
+    .install-tabs {
+      max-width: 740px; margin: 30px auto 0;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden;
+      text-align: left;
+    }
+    .tab-bar { display: flex; border-bottom: 1px solid var(--border); background: rgba(255,255,255,0.02); }
+    .tab-btn {
+      flex: 1; background: none; border: 0; color: var(--muted); padding: 11px 12px;
+      font-size: 13px; font-family: monospace; cursor: pointer; font-weight: 600;
+    }
+    .tab-btn.active { color: var(--accent); border-bottom: 2px solid var(--accent); background: rgba(52,211,153,0.06); }
+    .cmd-box {
+      padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px;
+      font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13.5px;
+    }
+    .copy-btn {
+      background: rgba(255,255,255,0.08); border: 1px solid var(--border); color: var(--text);
+      padding: 6px 12px; border-radius: 8px; cursor: pointer; font-size: 12px; font-family: monospace;
+    }
+    .theme-bar {
+      display: flex; justify-content: space-between; align-items: center;
+      margin: 36px 0 12px;
+    }
+    .theme-bar span { font-family: monospace; font-size: 13px; color: var(--muted); }
+    .toggle-group {
+      display: inline-flex; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 10px; padding: 3px; gap: 4px;
+    }
+    .toggle-btn {
+      border: 0; background: none; color: var(--muted); padding: 6px 14px;
+      border-radius: 7px; font-family: monospace; font-size: 12.5px; cursor: pointer; font-weight: 600;
+    }
+    .toggle-btn.active { background: var(--accent); color: #052e16; }
+    .showcase {
+      margin: 0 0 28px; border-radius: 16px; overflow: hidden;
+      border: 1px solid var(--border); box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+    }
+    .showcase img { width: 100%; display: block; }
+    .section { padding: 48px 0; border-top: 1px solid var(--border); }
+    .section h2 { font-size: 30px; letter-spacing: -0.03em; margin-bottom: 8px; }
+    .section .sub { color: var(--muted); margin-bottom: 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px;
+    }
+    .card h3 { font-size: 17px; margin-bottom: 8px; color: var(--text); }
+    .card p { font-size: 14.5px; color: var(--muted); }
+    .tag { font-family: monospace; font-size: 11.5px; color: var(--accent2); margin-bottom: 8px; display: inline-block; }
+    footer { padding: 34px 0 54px; border-top: 1px solid var(--border); text-align: center; color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo"><img src="../assets/logo-dark.svg" alt="LaunchCraft" /></div>
+      <nav>
+        <a href="#gallery">Visual Gallery</a>
+        <a href="#tools">9 Tools</a>
+        <a href="#demo">Live Terminal</a>
+        <a class="btn" href="https://github.com/madireis/launchcraft">Star on GitHub</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="eyebrow">0 Runtime Dependencies · 100% Local · 9 MCP Tools · 25/25 Viral Score</span>
+      <h1>Ship Series-A GitHub visuals.<br />From one local command.</h1>
+      <p>Generate 2x Retina dark/light KPI hero banners, dual-theme 3D mockups, animated vector SVG terminal demos, and 25-point viral readiness audits — no Figma, no Playwright download, no cloud.</p>
+
+      <div class="install-tabs">
+        <div class="tab-bar">
+          <button class="tab-btn active" onclick="setCmd(0)">CLI (npx)</button>
+          <button class="tab-btn" onclick="setCmd(1)">Claude Code</button>
+          <button class="tab-btn" onclick="setCmd(2)">Codex / Skills</button>
+          <button class="tab-btn" onclick="setCmd(3)">MCP Server</button>
+        </div>
+        <div class="cmd-box">
+          <code id="cmd-text">npx launchcraft audit .</code>
+          <button class="copy-btn" id="copy-btn" onclick="copyCmd()">Copy</button>
+        </div>
+      </div>
+
+      <div class="theme-bar">
+        <span>Generated by: <code>npx launchcraft kpi-hero examples/kpi-hero.json</code></span>
+        <div class="toggle-group">
+          <button class="toggle-btn active" id="btn-hero-dark" onclick="setHeroTheme('dark')">GitHub Dark</button>
+          <button class="toggle-btn" id="btn-hero-light" onclick="setHeroTheme('light')">GitHub Light</button>
+        </div>
+      </div>
+      <div class="showcase">
+        <img id="hero-img" src="../assets/hero-dark.png" alt="LaunchCraft 2x Retina KPI Hero" />
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <h2>Visual Studio Gallery</h2>
+      <p class="sub">Every image below was rendered locally on this machine by LaunchCraft with zero npm dependencies.</p>
+
+      <div class="theme-bar" style="margin-top:0">
+        <span><code>npx launchcraft mockup-3d examples/mockup-3d.json</code></span>
+        <span>2560×1360 · 2x Retina PNG</span>
+      </div>
+      <div class="showcase">
+        <img src="../assets/mockup-3d.png" alt="LaunchCraft dual-theme 3D mockup" />
+      </div>
+
+      <div class="theme-bar">
+        <span><code>npx launchcraft before-after examples/before-after.json</code></span>
+        <div class="toggle-group">
+          <button class="toggle-btn active" id="btn-ba-dark" onclick="setBaTheme('dark')">Dark</button>
+          <button class="toggle-btn" id="btn-ba-light" onclick="setBaTheme('light')">Light</button>
+        </div>
+      </div>
+      <div class="showcase">
+        <img id="ba-img" src="../assets/before-after-dark.png" alt="Before vs After visual card" />
+      </div>
+
+      <div class="theme-bar">
+        <span><code>npx launchcraft social-card examples/social-card.json</code></span>
+        <span>1280×640 · GitHub Social / OG Preview</span>
+      </div>
+      <div class="showcase">
+        <img src="../assets/social-preview.png" alt="GitHub Social Preview OG Card" />
+      </div>
+    </section>
+
+    <section id="demo" class="section">
+      <h2>4.3 KB Animated Vector Terminal Demo</h2>
+      <p class="sub">Rendered by <code>npx launchcraft term-demo examples/term-demo.json</code> — crisp vector text at 4K instead of blurry 8 MB GIFs.</p>
+      <div class="showcase">
+        <img src="../assets/terminal-demo.svg" alt="LaunchCraft animated SVG terminal demo" />
+      </div>
+    </section>
+
+    <section id="tools" class="section">
+      <h2>Nine tools. Zero bloat.</h2>
+      <p class="sub">Every command supports <code>--json</code> and <code>--dry-run</code> for reliable AI coding agent automation.</p>
+      <div class="grid">
+        <div class="card"><span class="tag">kpi-hero</span><h3>Dual Dark/Light KPI Cards</h3><p>Renders 2560×1280 2x Retina light & dark banners plus copy-paste <code>&lt;picture&gt;</code> HTML from a benchmark JSON.</p></div>
+        <div class="card"><span class="tag">mockup-3d</span><h3>3D Dual-Theme Mockups</h3><p>Frames your dark and light screenshots in an angled macOS showcase — zero Figma needed.</p></div>
+        <div class="card"><span class="tag">term-demo</span><h3>Animated Vector Terminal</h3><p>Emits ~4 KB looping SVG terminal replays that stay razor-sharp at 4K instead of 8 MB blurry GIFs.</p></div>
+        <div class="card"><span class="tag">audit</span><h3>25-Point Viral Readiness</h3><p>Checks README visuals, broken asset links, Linguist hygiene, benchmarks, i18n, and agent manifests in 2.5 ms.</p></div>
+        <div class="card"><span class="tag">scaffold-manifests</span><h3>Universal Agent Packaging</h3><p>Scaffolds <code>.claude-plugin/</code>, <code>.codex-plugin/</code>, <code>.agents/</code>, <code>.cursor/</code>, <code>SKILL.md</code>, and <code>.gitattributes</code>.</p></div>
+        <div class="card"><span class="tag">mcp</span><h3>Native Stdio MCP Server</h3><p>Zero-dependency JSON-RPC 2.0 server ready for Claude Code, Codex, Cursor, Gemini CLI, OpenCode & Antigravity.</p></div>
+      </div>
+    </section>
+
+    <footer>
+      MIT Licensed · Zero Telemetry · github.com/madireis/launchcraft
+    </footer>
+  </div>
+  <script>
+    const cmds = [
+      "npx launchcraft audit .",
+      "/plugin marketplace add madireis/launchcraft && /plugin install launchcraft",
+      "npx skills add madireis/launchcraft",
+      "claude mcp add launchcraft -- npx -y launchcraft mcp"
+    ];
+    function setCmd(i) {
+      document.getElementById("cmd-text").textContent = cmds[i];
+      document.querySelectorAll(".tab-btn").forEach((b, idx) => b.classList.toggle("active", idx === i));
+    }
+    function copyCmd() {
+      navigator.clipboard.writeText(document.getElementById("cmd-text").textContent);
+      const b = document.getElementById("copy-btn");
+      b.textContent = "Copied!";
+      setTimeout(() => (b.textContent = "Copy"), 1200);
+    }
+    function setHeroTheme(mode) {
+      document.getElementById("hero-img").src = `../assets/hero-${mode}.png`;
+      document.getElementById("btn-hero-dark").classList.toggle("active", mode === "dark");
+      document.getElementById("btn-hero-light").classList.toggle("active", mode === "light");
+    }
+    function setBaTheme(mode) {
+      document.getElementById("ba-img").src = `../assets/before-after-${mode}.png`;
+      document.getElementById("btn-ba-dark").classList.toggle("active", mode === "dark");
+      document.getElementById("btn-ba-light").classList.toggle("active", mode === "light");
+    }
+  </script>
+</body>
+</html>

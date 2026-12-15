@@ -1,0 +1,29 @@
+{
+  "name": "launchcraft",
+  "displayName": "LaunchCraft",
+  "version": "1.0.0",
+  "description": "Local GitHub launch studio for coding agents: render 2x Retina dark/light KPI hero banners, 3D dual-theme mockups, social OG cards, animated SVG terminal demos, and 25-point viral readiness audits with zero dependencies.",
+  "author": {
+    "name": "madireis",
+    "url": "https://github.com/madireis"
+  },
+  "homepage": "https://madireis.github.io/launchcraft/",
+  "repository": "https://github.com/madireis/launchcraft",
+  "license": "MIT",
+  "mcpServers": {
+    "launchcraft": {
+      "command": "npx",
+      "args": ["-y", "launchcraft", "mcp"]
+    }
+  },
+  "keywords": [
+    "github",
+    "readme",
+    "launch",
+    "agent-skills",
+    "mcp",
+    "claude-code",
+    "codex",
+    "cursor"
+  ]
+}

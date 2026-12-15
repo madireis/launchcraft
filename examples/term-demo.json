@@ -1,0 +1,15 @@
+{
+  "title": "launchcraft — local studio & viral audit",
+  "width": 860,
+  "lines": [
+    { "type": "cmd", "text": "npx launchcraft doctor", "delay": 0.2 },
+    { "type": "ok", "text": "✓ Chromium detected (2x Retina headless) · 0 runtime npm deps", "delay": 0.9 },
+    { "type": "cmd", "text": "npx launchcraft kpi-hero examples/kpi-hero.json --out assets/", "delay": 1.8 },
+    { "type": "ok", "text": "✓ Rendered assets/hero-dark.png  (2560x1280, 2x Retina)", "delay": 2.6 },
+    { "type": "ok", "text": "✓ Rendered assets/hero-light.png (2560x1280, 2x Retina)", "delay": 3.1 },
+    { "type": "cmd", "text": "npx launchcraft scaffold-manifests . --name my-tool", "delay": 4.0 },
+    { "type": "accent", "text": "✓ Created .claude-plugin/ .codex-plugin/ .agents/ .cursor/ SKILL.md .gitattributes", "delay": 4.8 },
+    { "type": "cmd", "text": "npx launchcraft audit .", "delay": 5.7 },
+    { "type": "ok", "text": "✓ Score: 25/25 (100%) · Grade: A+ (Trending Ready)", "delay": 6.4 }
+  ]
+}

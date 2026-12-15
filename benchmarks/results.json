@@ -1,0 +1,20 @@
+{
+  "measuredAt": "2026-12-15",
+  "node": "v26.8.1",
+  "platform": "win32/x64",
+  "runtimeDependencies": 0,
+  "sourceFootprintKb": 80.9,
+  "auditMedianMs": 2.49,
+  "vectorAssetsMs": 2.44,
+  "animatedTermSvgKb": 4.3,
+  "logoLockupDarkBytes": 1112,
+  "kpiHero2xRetina": {
+    "totalMs": 2427,
+    "darkMs": 1242,
+    "lightMs": 1182,
+    "darkKb": 368.3,
+    "lightKb": 324.3,
+    "resolution": "2560x1280",
+    "browser": "msedge.exe"
+  }
+}

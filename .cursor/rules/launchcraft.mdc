@@ -1,0 +1,13 @@
+---
+description: Generate local dark/light GitHub README hero graphics, 3D mockups, animated SVG demos, and run 25-point viral launch audits with LaunchCraft.
+alwaysApply: false
+---
+
+# LaunchCraft
+
+When asked to polish a repository README, generate hero graphics, create a GitHub social preview, or audit launch readiness:
+
+1. Check environment: `npx launchcraft doctor --json`
+2. Audit current repo: `npx launchcraft audit . --json`
+3. Generate missing assets (`kpi-hero`, `mockup-3d`, `before-after`, `logo-lockup`, `term-demo`, `social-card`) or call `launchcraft_*` MCP tools directly.
+4. Always embed dual dark/light images with `<picture><source media="(prefers-color-scheme: dark)" ...>` and re-run `audit` until broken local images = 0.

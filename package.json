@@ -1,0 +1,59 @@
+{
+  "name": "launchcraft",
+  "version": "1.0.0",
+  "type": "module",
+  "mcpName": "io.github.madireis/launchcraft",
+  "description": "Zero-dependency local GitHub launch studio & MCP server for coding agents: render 2x Retina dark/light KPI hero banners, 3D mockups, social OG cards, animated SVG demos, and 25-point viral readiness audits.",
+  "license": "MIT",
+  "bin": {
+    "launchcraft": "./bin/launchcraft.mjs"
+  },
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./mcp": "./src/mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    "examples",
+    "plugin.json",
+    ".claude-plugin",
+    ".codex-plugin",
+    ".agents",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/launchcraft.test.mjs",
+    "bench": "node benchmarks/run-bench.mjs",
+    "audit": "node bin/launchcraft.mjs audit .",
+    "dogfood": "node scripts/dogfood.mjs"
+  },
+  "keywords": [
+    "github",
+    "readme",
+    "agent-skills",
+    "mcp",
+    "mcp-server",
+    "claude-code",
+    "codex",
+    "cursor",
+    "gemini-cli",
+    "opencode",
+    "hero-banner",
+    "open-source",
+    "developer-tools",
+    "zero-dependencies"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/madireis/launchcraft.git"
+  },
+  "homepage": "https://madireis.github.io/launchcraft/",
+  "dependencies": {}
+}

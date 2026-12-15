@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "launchcraft",
+  "description": "Zero-dependency local GitHub launch studio & viral readiness auditor for coding agents.",
+  "owner": {
+    "name": "madireis",
+    "url": "https://github.com/madireis"
+  },
+  "plugins": [
+    {
+      "name": "launchcraft",
+      "description": "Render dark/light KPI heroes, 3D mockups, animated SVG terminal demos, and 25-point viral audits locally.",
+      "source": "./",
+      "version": "1.0.0",
+      "category": "developer-tools"
+    }
+  ]
+}

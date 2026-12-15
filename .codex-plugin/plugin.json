@@ -1,0 +1,8 @@
+{
+  "name": "launchcraft",
+  "version": "1.0.0",
+  "description": "Zero-dependency local GitHub launch studio & MCP server for coding agents.",
+  "repository": "https://github.com/madireis/launchcraft",
+  "license": "MIT",
+  "skills": ["./skills/launchcraft"]
+}
