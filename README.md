@@ -211,6 +211,17 @@ npm run bench   # Regenerate benchmarks/results.json
 npm run audit   # Verify 25/25 viral readiness score
 ```
 
+## Try on Glama
+
+You can inspect [LaunchCraft on Glama](https://glama.ai/mcp/servers/@madireis/launchcraft) before installing locally to:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
+
+<a href="https://glama.ai/mcp/servers/@madireis/launchcraft">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@madireis/launchcraft/badge" alt="LaunchCraft MCP server" />
+</a>
+
 ## License
 
 [MIT](LICENSE)
