@@ -20,6 +20,8 @@
 
 </div>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-madireis-launchcraft-314a9986/badge.svg)](https://www.tensorblock.co/mcp/servers/github-madireis-launchcraft-314a9986)
+
 ## ä¸»ãªç‰¹å¾´
 
 - **ä¾å­˜é–¢ä¿‚ã‚¼ãƒ­ã®ãƒ­ãƒ¼ã‚«ãƒ«æç”»**ï¼šæ—¢å­˜ã® Chrome / Edge / Brave / Chromium ã‚’è‡ªå‹•æ¤œå‡ºã—ã€2x Retina PNG ã‚’é«˜é€Ÿç”Ÿæˆã—ã¾ã™ã€‚

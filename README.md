@@ -43,6 +43,8 @@
 
 </div>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-madireis-launchcraft-314a9986/badge.svg)](https://www.tensorblock.co/mcp/servers/github-madireis-launchcraft-314a9986)
+
 ---
 
 ## Why LaunchCraft Exists

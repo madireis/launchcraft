@@ -20,6 +20,8 @@
 
 </div>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-madireis-launchcraft-314a9986/badge.svg)](https://www.tensorblock.co/mcp/servers/github-madireis-launchcraft-314a9986)
+
 ## 核心能力
 
 - **0 依赖本地渲染**：自动检测系统已安装的 Chrome / Edge / Brave / Chromium，直接输出 `2560x1280` 2x Retina PNG，无需 300 MB Playwright 依赖。
